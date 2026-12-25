@@ -18,7 +18,7 @@ To reproduce the figures in `docs/`:
    python scripts/parallel_loop_solver.py
    python scripts/spool_gain_tuning.py
    python scripts/dynamic_surge_transient.py
-   
+   python scripts/multiphysics_coupled_check.py
    ```
 
 
