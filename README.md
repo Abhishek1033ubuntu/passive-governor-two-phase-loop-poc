@@ -1,10 +1,12 @@
 # passive-governor-two-phase-loop-poc
 
 ![Status](https://img.shields.io/badge/Status-POC%20Verified-brightgreen)
+![Multiphysics%20POC](https://img.shields.io/badge/Multiphysics%20POC-Verified-2ea44f)
+![In--Silico](https://img.shields.io/badge/In--Silico-Verified-007ec6)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)
-![AI%20Collaboration](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4)
+![AI%20Collaboration](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4)  
 
 **Proof-of-concept simulation of two-phase flow maldistribution & Ledinegg instability mitigation in parallel evaporator/condenser loops using a passive pressure-balanced spool governor and F-DLC anti-fouling coating.**
 
