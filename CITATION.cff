@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or technical report in your research, please cite it as below."
+title: "passive-governor-two-phase-loop-poc: Two-Phase Flow Maldistribution & Ledinegg Instability Mitigation"
+version: 1.0.0
+date-released: 2026-12-25
+url: "https://github.com/Abhishek1033ubuntu/passive-governor-two-phase-loop-poc"
+repository-code: "https://github.com/Abhishek1033ubuntu/passive-governor-two-phase-loop-poc"
+license: MIT
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+    email: "abhishek1033@gmail.com"
+abstract: >-
+  Proof-of-concept simulation of two-phase flow maldistribution and Ledinegg
+  instability mitigation in parallel evaporator/condenser loops using a
+  passive pressure-balanced spool governor and bonded F-DLC (Fluorinated
+  Diamond-Like Carbon) anti-fouling coating.
+keywords:
+  - two-phase-flow
+  - evaporator
+  - ledinegg-instability
+  - passive-governor
+  - fdlc-coating
+  - anti-fouling
+  - thermal-hydraulics
+  - python-simulation
