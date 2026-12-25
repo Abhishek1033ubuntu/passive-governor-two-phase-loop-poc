@@ -6,7 +6,8 @@
 ![License](https://img.shields.io/badge/License-MIT-blue)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-a6ce39)
-![AI%20Collaboration](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4)  
+![AI%20Collaboration](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4) 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25637350-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25637350)  
 
 **Proof-of-concept simulation of two-phase flow maldistribution & Ledinegg instability mitigation in parallel evaporator/condenser loops using a passive pressure-balanced spool governor and F-DLC anti-fouling coating.**
 
