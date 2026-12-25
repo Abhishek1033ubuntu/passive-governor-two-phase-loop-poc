@@ -9,10 +9,11 @@ To reproduce the figures in `docs/`:
 1. Install dependencies:
    ```bash
    pip install -r requirements.txt
-
-```
+   
+   ```
 
 2. Run each simulation script from the repository root:
+
 ```bash
 python scripts/parallel_loop_solver.py
 python scripts/spool_gain_tuning.py
