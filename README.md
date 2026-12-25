@@ -113,22 +113,27 @@ The following international standards, research programs, and institutional reso
 ```text
 passive-governor-two-phase-loop-poc/
 ├── README.md                          # Project overview, iterations, findings & references
-├── CITATION.cff                       # Citation metadata (Abhishek Singh, ORCID)
-├── LICENSE                            # MIT License
+├── CITATION.cff                       # Citation metadata (Abhishek Singh, ORCID: 0009-0004-6913-096X)
+├── LICENSE                            # MIT License (Copyright (c) 2026 Abhishek Singh)
 ├── CONTRIBUTING.md                    # Contribution & reproducibility guidelines
 ├── requirements.txt                   # numpy, scipy, matplotlib
+├── .gitignore                         # Ignores cache, virtualenvs, checkpoints & export zips
+│
 ├── docs/
 │   ├── TECHNICAL-REPORT-FINAL.md      # Full engineering case study report
 │   ├── REFERENCES.md                  # IP-protection notice (references on request)
 │   ├── architecture_infographic.png   # Challenge vs. Passive Governor + F-DLC diagram
 │   ├── fouling_and_ledinegg.png       # 0–5 yr crossover sweep & Ledinegg N-curve
 │   ├── spool_gain_sweep.png           # Gain 2.5 -> 45.0 optimization plot
-│   └── dynamic_surge_response.png     # 10-second +40% heat-flux transient response
+│   ├── dynamic_surge_response.png     # 10-second +40% heat-flux transient response
+│   └── multiphysics_coupled_stress.png # 4-domain CHT, FSI, fouling & tribology check
+│
 └── scripts/
+    ├── __init__.py                    # Package metadata (v1.0.0)
     ├── parallel_loop_solver.py        # 4-channel steady-state solver & Ledinegg curves
     ├── spool_gain_tuning.py           # Proportional gain sweep vs. ±10% tolerance
-    └── dynamic_surge_transient.py     # Second-order ODE damping & chatter check
-
+    ├── dynamic_surge_transient.py     # Second-order ODE damping & chatter check
+    └── multiphysics_coupled_check.py  # Coupled CHT, FSI, fouling & erosion stress test
 ```
 
 ---
