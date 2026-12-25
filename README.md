@@ -75,6 +75,10 @@ Rather than active sensors or electronically actuated valves, this study adapts 
 With optimal hydraulic damping (**ζ = 0.70** via a calibrated bleed orifice in the back-pressure chamber) and F-DLC ultra-low stiction, the tuned spool settles cleanly within **~1.0 second** with minimal overshoot and no sustained chatter.
 ![10-Second Dynamic Surge Response](docs/dynamic_surge_response.png)
 
+### 4. Coupled Multiphysics Stress Check (CHT · FSI · Fouling · Tribology)
+Evaluates thermal-fluid dry-out wall temperature, FSI spool vibration across slugging frequencies, 5-year oil-varnish fouling growth, and F-DLC coating thickness retention over the 5-year overhaul cycle.
+![Coupled Multiphysics Verification](docs/multiphysics_coupled_stress.png)
+
 ---
 
 ## Governing Model Summary
