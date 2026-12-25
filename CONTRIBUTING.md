@@ -14,12 +14,12 @@ To reproduce the figures in `docs/`:
 
 2. Run each simulation script from the repository root:
 
-```bash
-python scripts/parallel_loop_solver.py
-python scripts/spool_gain_tuning.py
-python scripts/dynamic_surge_transient.py
-
-```
+   ```bash
+   python scripts/parallel_loop_solver.py
+   python scripts/spool_gain_tuning.py
+   python scripts/dynamic_surge_transient.py
+   
+   ```
 
 
 3. Generated plots are saved directly into `docs/`.
